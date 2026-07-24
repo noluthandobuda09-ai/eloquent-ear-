@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# If you publish at the domain root, ensure this robots.txt is placed at https://yourdomain.com/robots.txt
+# Update the Sitemap line to point to your real sitemap URL.
+Sitemap: https://yourdomain.com/sitemap.xml
