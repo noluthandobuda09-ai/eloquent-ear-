@@ -108,9 +108,9 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 
   const quizShown = window.localStorage && localStorage.getItem('eloquentEarQuizShown') === 'true';
-  const shouldShowQuiz = quizOverlay && !quizShown;
+  const shouldShowQuiz = false;
 
-  if (shouldShowQuiz) {
+  if (shouldShowQuiz && quizOverlay && !quizShown) {
     quizOverlay.classList.add('active');
     document.body.classList.add('quiz-open');
     renderQuizStep();
