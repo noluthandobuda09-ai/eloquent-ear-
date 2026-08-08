@@ -1,5 +1,0 @@
-User-agent: *
-Allow: /
-
-# Replace with your actual sitemap URL if you publish to a domain
-Sitemap: https://yourdomain.com/eloquent-ear/sitemap.xml
